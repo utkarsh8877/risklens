@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+.risklens-data/
+coverage/
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+next-env.d.ts
